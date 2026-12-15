@@ -1,0 +1,10 @@
+# MAE 417 - Rocket Nozzle Optimization
+# Author: Addisyn Carruthers
+# Old Dominion University
+#
+# Scientific computing dependencies
+
+numpy
+scipy
+matplotlib
+cantera
