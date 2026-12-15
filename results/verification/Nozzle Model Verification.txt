@@ -1,0 +1,62 @@
+Cantera Isentropic Nozzle Model
+--------------------------------------
+Expansion ratio: 10.00
+
+THROAT CONDITIONS
+Throat pressure: 2856.85 kPa
+Throat temperature: 3142.40 K
+Throat Mach number: 1.0000
+Mass flow rate: 3.0647 kg/s
+
+EXIT CONDITIONS
+Exit Mach number: 3.1952
+Exit temperature: 1803.42 K
+Exit pressure: 67.13 kPa
+Exit velocity: 2651.90 m/s
+
+MODEL CHECKS
+Exit Mach > 1: True
+Exit pressure < throat pressure: True
+Exit temperature < chamber temperature: True
+
+Nozzle Mass Conservation Verification
+------------------------------------------------
+Throat mass flow: 3.06467887 kg/s
+Exit mass flow:   3.06467887 kg/s
+
+Absolute error: 0.0000000000 kg/s
+Relative error: 0.00000000%
+
+Mass conservation: PASS
+
+Nozzle Energy Conservation Verification
+------------------------------------------------
+Chamber stagnation enthalpy: -4980484.3837 J/kg
+Exit total specific energy:  -4980484.3837 J/kg
+
+Absolute error: 0.00000000 J/kg
+Relative error: 0.00000000%
+
+Energy conservation: PASS
+
+Isentropic Flow Verification
+------------------------------------------------
+Chamber entropy: 10892.566205 J/(kg K)
+Throat entropy:  10892.566205 J/(kg K)
+Exit entropy:    10892.566205 J/(kg K)
+
+Throat entropy error: 0.00000000 J/(kg K)
+Exit entropy error:   0.00000000 J/(kg K)
+
+Isentropic flow verification: PASS
+
+Numerical Solver Verification
+------------------------------------------------
+Throat Mach residual: 1.6653345369e-15
+Exit mass flux residual: 3.1946001400e-11 kg/(m^2 s)
+Exit relative residual: 1.0423931100e-13
+
+Throat solver: PASS
+Exit solver: PASS
+
+Numerical solver verification: PASS

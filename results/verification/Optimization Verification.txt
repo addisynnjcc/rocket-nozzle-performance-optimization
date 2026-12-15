@@ -1,0 +1,48 @@
+Cantera Isentropic Nozzle Model
+--------------------------------------
+Expansion ratio: 10.00
+
+THROAT CONDITIONS
+Throat pressure: 2856.85 kPa
+Throat temperature: 3142.40 K
+Throat Mach number: 1.0000
+Mass flow rate: 3.0647 kg/s
+
+EXIT CONDITIONS
+Exit Mach number: 3.1952
+Exit temperature: 1803.42 K
+Exit pressure: 67.13 kPa
+Exit velocity: 2651.90 m/s
+
+MODEL CHECKS
+Exit Mach > 1: True
+Exit pressure < throat pressure: True
+Exit temperature < chamber temperature: True
+
+Cantera Expansion-Ratio Sweep
+----------------------------------------------------------------------
+   Expansion    Exit Mach    Exit P (kPa)      Thrust (N)      Isp (s)
+----------------------------------------------------------------------
+         5.0       2.7276          169.40         7769.45       258.51
+        10.0       3.1952           67.13         7785.26       259.04
+        15.0       3.4623           39.53         7534.47       250.70
+        20.0       3.6516           27.24         7191.36       239.28
+        25.0       3.7993           20.43         6802.45       226.34
+        30.0       3.9207           16.17         6386.57       212.50
+        35.0       4.0241           13.27         5953.10       198.08
+        40.0       4.1143           11.18         5507.34       183.25
+
+Parametric sweep completed successfully!
+Total nozzle configurations: 71
+
+Final Nozzle Optimization Verification
+-------------------------------------------------------------------------------------
+  Altitude    Optimal Ratio     Exit P (kPa)    Ambient P (kPa)         Status
+-------------------------------------------------------------------------------------
+         0           7.3253         101.3250           101.3250        MATCHED
+         5          11.7980          54.0483            54.0483        MATCHED
+        10          20.4293          26.4999            26.4999        MATCHED
+        15          37.5823          12.1118            12.1118        MATCHED
+        20          40.0000          11.1832             5.5293    UPPER LIMIT
+        25          40.0000          11.1832             2.5492    UPPER LIMIT
+        30          40.0000          11.1832             1.1970    UPPER LIMIT
