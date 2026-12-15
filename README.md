@@ -162,7 +162,7 @@ Consequently, the computational results should be interpreted within the scope o
 | [results/figures](results/figures/) | All 22 original engineering visualizations |
 | [results/tables](results/tables/) | Final numerical engineering results |
 | [results/verification](results/verification/) | Original model and optimization verification records |
-| [presentation](presentation/) | Original technical presentation and recorded oral presentation |
+| [presentation](presentation/) | Original technical presentation slides |
 
 ## Technical Competencies
 
@@ -205,6 +205,8 @@ See the [original engineering documentation](documentation/) for the complete re
 
 This project was completed by Addisyn Carruthers as part of MAE 417 – Propulsion Systems at Old Dominion University.
 
-The original engineering documentation, computational source code, generated figures, numerical results, verification records, and presentation materials are preserved within this repository.
+The original engineering documentation, computational source code, generated figures, numerical results, verification records, and technical presentation slides are preserved within this repository.
+
+A recorded oral presentation was also completed as part of the original academic project but has been intentionally excluded from this public repository.
 
 Third-party computational libraries retain their respective authorship and licensing terms.
