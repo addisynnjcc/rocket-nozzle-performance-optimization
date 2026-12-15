@@ -1,0 +1,37 @@
+FINAL ENGINEERING RESULTS
+=================================================================
+
+1. BASELINE NOZZLE COMPARISON
+-----------------------------------------------------------------
+Ideal thrust: 7639.98 N
+Cantera thrust: 7785.26 N
+Ideal Isp: 262.39 s
+Cantera Isp: 259.04 s
+
+2. SEA-LEVEL OPTIMIZATION
+-----------------------------------------------------------------
+Ideal optimal ratio: 6.7346
+Cantera optimal ratio: 7.3253
+Cantera maximum thrust: 7836.58 N
+
+3. FIXED-GEOMETRY OPTIMIZATION
+-----------------------------------------------------------------
+Optimal fixed expansion ratio: 19.0326
+Maximum mean thrust: 8638.00 N
+Improvement over baseline: 1.5263%
+
+4. ALTITUDE-WEIGHTING SENSITIVITY
+-----------------------------------------------------------------
+Equal Weighting Ratio:  19.0326  Thrust:  8638.00 N
+Low-Altitude Emphasis Ratio:  12.6445  Thrust:  8326.13 N
+High-Altitude Emphasis Ratio:  29.2095  Thrust:  8924.67 N
+
+5. CHAMBER-PRESSURE SENSITIVITY
+-----------------------------------------------------------------
+Thrust change (3-7 MPa): 205.04%
+
+6. CHAMBER-TEMPERATURE SENSITIVITY
+-----------------------------------------------------------------
+Isp change (3000-3800 K): 13.39%
+
+FINAL RESULTS VERIFICATION: PASS
